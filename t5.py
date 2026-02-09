@@ -1,6 +1,12 @@
 # [5단계] 메인 앱 (t5.py)
 import streamlit as st
 import time
+import os
+import sys
+
+# 현재 디렉토리를 경로에 추가하여 모듈 임포트 보장
+sys.path.append(os.path.dirname(__file__))
+
 import streamlit.components.v1 as components
 from t1 import COLUMNS, ROWS
 from t2 import get_random_piece
